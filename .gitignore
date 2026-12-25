@@ -1,22 +1,25 @@
-# Lindungi seluruh berkas pengerjaan lokal, instruksi Dicoding, evidence pack, dan kunci privat
-submission-1/
+# Abaikan isi submission-1/ dan submission-2/ secara default (instruksi, evidence pack, private keys, referensi-agent)
+submission-1/*
+!submission-1/submission-saya/
+submission-1/submission-saya/*
+!submission-1/submission-saya/submission/
 submission-2/
 private-keys/
 referensi-agent/
-submission-saya/
 evidence-pack/
 
-# Jangan pernah mengunggah kunci privat, sertifikat lokal, arsip submission, atau dokumen mentah
+# Jangan pernah mengunggah kunci privat, detail soal, resource evidence pack, atau arsip ZIP
 *.key
 privat-*.pem
 *.zip
 *.pcapng
 *.bin
-*.pdf
-*.xlsx
 *.docx
 *.html
 *_files/
+sertifikat/
+wlan/
+firmware/
 
 # File sistem & editor
 .DS_Store

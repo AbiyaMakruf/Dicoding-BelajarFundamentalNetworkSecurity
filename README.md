@@ -20,7 +20,7 @@ Repositori ini mendokumentasikan proyek submission untuk kelas Dicoding **Belaja
 Proyek ini disusun dalam skenario simulasi sebagai **Junior Network Security Analyst** pada **PT Antarkita Logistik Nusantara (Antarkita)** untuk menyusun laporan penilaian keamanan jaringan komprehensif berbasis *evidence pack* resmi kelas (tanpa menyentuh jaringan atau perangkat milik pihak lain).
 
 > [!NOTE]
-> Demi menjaga integritas akademik Dicoding dan privasi, repositori ini **hanya memuat dokumentasi metodologi, arsitektur analisis, serta bukti kelulusan**. Berkas *evidence pack* asli, laporan PDF/Excel submission mentah, arsip ZIP, maupun kunci privat RSA **tidak** dipublikasikan di repositori ini.
+> Repositori ini memuat **hasil akhir pengerjaan submission** (`laporan-fase-1.pdf`, `worksheet-submission-1.xlsx`, dan `bukti-k3/`) serta bukti kelulusan Bintang 5. Demi menjaga integritas akademik Dicoding dan keamanan kunci, **detail soal/instruksi, kunci privat RSA, serta resource *evidence pack* asli** (`sertifikat/`, `wlan/`, `firmware/`, `profil-antarkita.pdf`, dan `rekaman-hub-gudang.pcapng`) **tidak** dipublikasikan di repositori ini.
 
 ### Cakupan Submission Awal: Analisis Risiko dan Kerentanan Jaringan
 1. **Kriteria 1 — Register Aset dan Risiko (Advanced, 4/4 pts):** Pemetaan 12 aset jaringan dengan pemisahan tegas antara *Vulnerability* dan *Threat*, penilaian $T \times V \rightarrow \text{Likelihood}$, pemetaan *Risk Matrix*, penentuan 5 prioritas risiko teratas sesuai *tie-breaker*, pemetaan kontrol dari Katalog Kontrol, serta keterkaitan insiden (`INS-1`, `INS-2`, `INS-3`) dan `ID Risiko` lintas kriteria.
@@ -45,11 +45,29 @@ Proyek ini disusun dalam skenario simulasi sebagai **Junior Network Security Ana
 
 ```text
 Dicoding-BelajarFundamentalNetworkSecurity/
-├── .gitignore                      # Mengabaikan berkas submission mentah, evidence pack, & kunci privat
-├── README.md                       # Dokumentasi lengkap proyek & pemenuhan kriteria Advanced
-└── readme/
-    └── nilai-submission-1.png      # Bukti penilaian Bintang 5 Submission Awal Dicoding
+├── .gitignore                                                  # Mengabaikan detail soal, evidence pack, & kunci privat
+├── README.md                                                   # Dokumentasi lengkap proyek & pemenuhan kriteria Advanced
+├── readme/
+│   └── nilai-submission-1.png                                  # Bukti penilaian Bintang 5 Submission Awal Dicoding
+└── submission-1/
+    └── submission-saya/
+        └── submission/                                         # Hasil akhir Submission Awal (Bintang 5)
+            ├── laporan-fase-1.pdf                              # Laporan analisis risiko & kerentanan jaringan
+            ├── worksheet-submission-1.xlsx                     # Worksheet hasil penilaian (8 lembar terisi)
+            └── bukti-k3/                                       # Bukti kriptografi Advanced Kriteria 3 (tanpa kunci privat)
+                ├── publik-abiyamf.pem                          # Kunci publik RSA
+                ├── firmware-abiyamf.sig                        # Tanda tangan digital firmware
+                └── hasil-verify.txt                            # Hasil verifikasi openssl verify
 ```
+
+### Daftar Berkas Submission Awal
+
+- [`laporan-fase-1.pdf`](submission-1/submission-saya/submission/laporan-fase-1.pdf) — Laporan akhir Fase 1 lengkap dengan screenshot analisis.
+- [`worksheet-submission-1.xlsx`](submission-1/submission-saya/submission/worksheet-submission-1.xlsx) — Worksheet berisi seluruh 8 lembar penilaian (Kriteria 1–4).
+- [`bukti-k3/publik-abiyamf.pem`](submission-1/submission-saya/submission/bukti-k3/publik-abiyamf.pem) — Kunci publik RSA untuk verifikasi tanda tangan firmware.
+- [`bukti-k3/firmware-abiyamf.sig`](submission-1/submission-saya/submission/bukti-k3/firmware-abiyamf.sig) — Berkas tanda tangan digital SHA-256 atas firmware AP kantor.
+- [`bukti-k3/hasil-verify.txt`](submission-1/submission-saya/submission/bukti-k3/hasil-verify.txt) — Keluaran `openssl verify` rantai sertifikat & tanda tangan firmware.
+- [`readme/nilai-submission-1.png`](readme/nilai-submission-1.png) — Bukti penilaian Bintang 5 dari reviewer Dicoding.
 
 ---
 

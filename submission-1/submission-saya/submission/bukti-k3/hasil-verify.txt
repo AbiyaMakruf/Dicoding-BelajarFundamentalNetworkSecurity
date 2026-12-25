@@ -1,0 +1,14 @@
+﻿=== Verifikasi Rantai Sertifikat (openssl verify) ===
+$ openssl verify -CAfile sertifikat/root-ca.crt -untrusted sertifikat/intermediate.crt sertifikat/portal.crt
+sertifikat/portal.crt: OK
+
+$ openssl verify -CAfile sertifikat/root-ca.crt -untrusted sertifikat/intermediate.crt sertifikat/wms.crt
+C=ID, O=PT Antarkita Logistik Nusantara, CN=wms.antarkita.test
+error 18 at 0 depth lookup: self-signed certificate
+C=ID, O=PT Antarkita Logistik Nusantara, CN=wms.antarkita.test
+error 10 at 0 depth lookup: certificate has expired
+error sertifikat/wms.crt: verification failed
+
+=== Verifikasi Tanda Tangan Digital Firmware ===
+$ openssl dgst -sha256 -verify bukti-k3/publik-abiyamf.pem -signature bukti-k3/firmware-abiyamf.sig firmware/ap-kantor-v3.1.0.bin
+Verified OK
