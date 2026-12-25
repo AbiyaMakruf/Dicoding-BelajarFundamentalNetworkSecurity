@@ -1,0 +1,27 @@
+# Lindungi seluruh berkas pengerjaan lokal, instruksi Dicoding, evidence pack, dan kunci privat
+submission-1/
+submission-2/
+private-keys/
+referensi-agent/
+submission-saya/
+evidence-pack/
+
+# Jangan pernah mengunggah kunci privat, sertifikat lokal, arsip submission, atau dokumen mentah
+*.key
+privat-*.pem
+*.zip
+*.pcapng
+*.bin
+*.pdf
+*.xlsx
+*.docx
+*.html
+*_files/
+
+# File sistem & editor
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.vscode/
+.idea/
